@@ -1,0 +1,78 @@
+//static bool checktext(string[] text, string name)
+//{
+//    foreach (var item in text)
+//    {
+//        if (item == name)
+//        {
+//            return true;
+//        }
+//        return false;
+//    }
+//}
+//string[] text = { "salam", "sagol", "kitab", "yusif" };
+//Console.WriteLine(checktext(text, "yusif"));
+
+
+//int FindEvenArray(int[] arr)
+//{
+//    int Count = 0;
+//    var result = Array.FindAll(arr, i => i % 2 == 0);
+
+//    foreach (var item in result)
+//    {
+//        Count++;
+//    }
+//    return Count;
+//}
+
+//Console.WriteLine(FindEvenArray([2, 3, 4, 5, 6]));
+
+
+//int FindOfNumbers(int[] nums)
+//{
+//    int res= 1;
+//    var datas = Array.FindAll(nums, n => n >= 1 && n <= 20);
+
+//    foreach (var item in datas)
+//    {
+//        res *= item;
+//    }
+//    return res;
+//}
+//Console.WriteLine(FindOfNumbers([6, 8, 9, 11, 22, 45]));
+
+
+
+
+//static void ReplaceWordsToUpper(string[] arr)
+//{
+
+//    for (int i = 0; i < arr.Length; i++)
+//    {
+//        arr[i] = arr[i].ToUpper();
+//    }
+
+//    foreach (var item in arr)
+//    {
+//        Console.WriteLine(item);
+//    }
+//}
+
+//string[] names = ["Yusif", "Ali", "Elcin"];
+
+
+//ReplaceWordsToUpper(names);
+
+//static void ShowWordForList(string[] arr)
+//{
+//    for (int i = 0; i < arr.Length; i++)
+//    {
+//        if (arr[i].StartsWith("u"))
+//        {
+//            Console.WriteLine(arr[i]);
+//        }
+//    }
+
+//}
+
+//ShowWordForList(["ulduz", "ali", "yusif", "ugur"]);
